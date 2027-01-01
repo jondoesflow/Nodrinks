@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Alcohol free since 18 June 2026.">
+<meta name="description" content="Alcohol free since 1 January 2027.">
 <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
 <title>No Drinks</title>
@@ -124,7 +124,7 @@
 <main>
   <header>
     <div class="label">Alcohol free since</div>
-    <h1>18 June 2026</h1>
+    <h1>1 January 2027</h1>
   </header>
 
   <section aria-label="Time without alcohol">
@@ -148,7 +148,7 @@
 <script>
 (function () {
   // Start date (UTC). Each new day is counted from 00:01 UTC.
-  var START = Date.UTC(2026, 5, 18); // 18 June 2026
+  var START = Date.UTC(2027, 0, 1); // 1 January 2027
   var DAY_MS = 86400000;
   var ROLLOVER_MS = 60000;           // 00:01 UTC
   var PER_WEEK = 96;
@@ -168,7 +168,7 @@
     var now = Date.now();
     var e = effectiveDate(now);
     var today = Date.UTC(e.y, e.m, e.d);
-    // Inclusive count: 18 June 2026 itself is day 1.
+    // Inclusive count: 1 January 2027 itself is day 1.
     var end = today + DAY_MS;
     var totalDays = Math.max(0, Math.round((end - START) / DAY_MS));
 
